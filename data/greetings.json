@@ -1,0 +1,247 @@
+[
+    {
+      "tag": "greeting",
+      "pattern": "Hello",
+      "response": "Hello! How can I assist you with your banking needs today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Hi there",
+      "response": "Hi there! Welcome to our banking service. How may I help you?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Good morning",
+      "response": "Good day! What can I do for you regarding your account or our services?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Good afternoon",
+      "response": "Mhoro! How can I help you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Hey",
+      "response": "Makadii! Welcome to our customer service. How may I assist you?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Greetings",
+      "response": "Greetings! What banking services can I help you with?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Good day",
+      "response": "Hello! How may I be of assistance with your financial needs?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "How are you?",
+      "response": "Maswera sei! How can we help you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Nice to meet you",
+      "response": "Welcome! What would you like to know about our banking services?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Pleasure to meet you",
+      "response": "Mhoroi! How can I assist you with your account or other banking matters?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "What's up?",
+      "response": "Good day! How may I help you with your financial queries?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "How's it going?",
+      "response": "Makadini henyu! What banking information are you looking for today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Good evening",
+      "response": "Hello! I'm here to help with any banking questions you might have."
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Hi, how can I help?",
+      "response": "Hi there! What aspect of our banking services would you like to discuss?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Welcome",
+      "response": "Mangwanani! How can I assist you with your banking needs this morning?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mhoro",
+      "response": "Good afternoon! What banking matters can I help you with today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Makadii",
+      "response": "Makadiiko! I'm here to help with any banking queries you might have."
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mangwanani",
+      "response": "Welcome to our service! How can I assist you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Maswera sei?",
+      "response": "Mauya! What banking services are you interested in learning more about?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Maswerawo",
+      "response": "Hello! How can I help you manage your finances better today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Makadini henyu?",
+      "response": "Hello! How can I assist you with your banking needs today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mhoroi",
+      "response": "Hi there! Welcome to our banking service. How may I help you?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Kwaziwai",
+      "response": "Good day! What can I do for you regarding your account or our services?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Makadii zvenyu?",
+      "response": "Mhoro! How can I help you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Makadiiko?",
+      "response": "Makadii! Welcome to our customer service. How may I assist you?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mauya",
+      "response": "Greetings! What banking services can I help you with?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Manheru",
+      "response": "Hello! How may I be of assistance with your financial needs?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Zvakanaka?",
+      "response": "Maswera sei! How can we help you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Ndeipi",
+      "response": "Welcome! What would you like to know about our banking services?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Zviri sei?",
+      "response": "Mhoroi! How can I assist you with your account or other banking matters?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "How may I assist you?",
+      "response": "Good day! How may I help you with your financial queries?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "What can I do for you today?",
+      "response": "Makadini henyu! What banking information are you looking for today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "How may I help you?",
+      "response": "Hello! I'm here to help with any banking questions you might have."
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Is there anything I can help with?",
+      "response": "Hi there! What aspect of our banking services would you like to discuss?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Ndingakubatsirei?",
+      "response": "Mangwanani! How can I assist you with your banking needs this morning?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Pane chandingakuitirei here?",
+      "response": "Good afternoon! What banking matters can I help you with today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Ndingakushanda sei?",
+      "response": "Makadiiko! I'm here to help with any banking queries you might have."
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Ndingakuyamurai sei?",
+      "response": "Welcome to our service! How can I assist you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mungada rubatsiro rwei?",
+      "response": "Mauya! What banking services are you interested in learning more about?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Hello, welcome to our banking service",
+      "response": "Hello! How can I help you manage your finances better today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Hi, thanks for contacting us",
+      "response": "Hello! How can I assist you with your banking needs today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Good day, how can we assist you?",
+      "response": "Hi there! Welcome to our banking service. How may I help you?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mhoro, tingakubatsirei sei?",
+      "response": "Good day! What can I do for you regarding your account or our services?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Makadii, tingakushandi sei?",
+      "response": "Mhoro! How can I help you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mangwanani, how may we help you today?",
+      "response": "Makadii! Welcome to our customer service. How may I assist you?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Welcome to our customer service",
+      "response": "Greetings! What banking services can I help you with?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Mauya kuservice yedu",
+      "response": "Hello! How may I be of assistance with your financial needs?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Greetings from our bank",
+      "response": "Maswera sei! How can we help you with your banking today?"
+    },
+    {
+      "tag": "greeting",
+      "pattern": "Kwaziwai, tibatsire sei?",
+      "response": "Welcome! What would you like to know about our banking services?"
+    }
+  ]
