@@ -1,0 +1,122 @@
+[
+    {
+        "tag": "loan_application" , 
+        "pattern": "How can I apply for a loan?",
+        "response": "To apply for a loan, you can visit any of our branches or apply online through our website. You'll need to provide identification, proof of income, and details about the purpose of the loan. Would you like more information about a specific type of loan?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "I need information about loan applications",
+        "response": "Our loan application process is straightforward. You can start by filling out an application form either online or at a branch. We'll need some documents like ID, proof of address, and income statements. After submission, we'll review your application and get back to you within 3-5 business days. Do you have any specific questions about the process?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "What's the process for getting a loan?",
+        "response": "We offer various types of loans including personal loans, home loans, and business loans. Each has different requirements and interest rates. To apply, you'll need to provide personal information, financial details, and the purpose of the loan. Would you like to know more about a particular loan type?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Can you help me with a loan application?",
+        "response": "To apply for a loan, you can visit any of our branches or apply online through our website. You'll need to provide identification, proof of income, and details about the purpose of the loan. Would you like more information about a specific type of loan?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "What are the requirements for a loan application?",
+        "response": "Our loan application process is straightforward. You can start by filling out an application form either online or at a branch. We'll need some documents like ID, proof of address, and income statements. After submission, we'll review your application and get back to you within 3-5 business days. Do you have any specific questions about the process?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "I want to apply for a loan",
+        "response": "We offer various types of loans including personal loans, home loans, and business loans. Each has different requirements and interest rates. To apply, you'll need to provide personal information, financial details, and the purpose of the loan. Would you like to know more about a particular loan type?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Tell me about your loan options",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": ,
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "How do I start the loan application process?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "What documents do I need for a loan application?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Are there any loans available for me?",
+        "response": "The maximum loan amount depends on various factors like your income, credit history, and the type of loan. For personal loans, we typically offer up to [AMOUNT]. For home or business loans, the amounts can be higher. Would you like to discuss your specific situation to determine what you might qualify for?",
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": ,
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Do you offer personal loans?",
+        "response": "The maximum loan amount depends on various factors like your income, credit history, and the type of loan. For personal loans, we typically offer up to [AMOUNT]. For home or business loans, the amounts can be higher. Would you like to discuss your specific situation to determine what you might qualify for?"         
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Can I apply for a loan online?",
+        "response": "Yes, you can apply for a loan online through our secure website. You'll need to create an account, fill out the application form, and upload the necessary documents. It's a convenient way to apply anytime, anywhere. Would you like me to guide you through the online application process?",
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "What interest rates do you offer on loans?",
+        "response": ""
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Do I need a guarantor for a loan?",
+        "response": "We offer various types of loans including personal loans, home loans, and business loans. Each has different requirements and interest rates. To apply, you'll need to provide personal information, financial details, and the purpose of the loan. Would you like to know more about a particular loan type?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Can you explain the loan repayment terms?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Is there a minimum credit score required for a loan?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "How soon can I get the money after applying for a loan?",
+        "response": "Our loan application process usually takes 3-5 business days from the time we receive all required documents. However, this can vary depending on the type and complexity of the loan. Is there a particular timeline you're working with?"
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "What happens if I miss a loan payment?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Can I pay off my loan early without penalties?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern": "Do you offer secured or unsecured loans?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern":  "What factors do you consider when approving a loan?",
+        "response": ,
+    },
+    {
+        "tag": "loan_application" ,
+        "pattern":  "Is there an application fee for loans?",
+        "response": ,
+    }
+]

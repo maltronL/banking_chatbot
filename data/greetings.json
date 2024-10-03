@@ -22,7 +22,7 @@
     {
       "tag": "greeting",
       "pattern": "Hey",
-      "response": "Makadii! Welcome to our customer service. How may I assist you?"
+      "response": "Makadini! Welcome to ZWMB Whatsapp Customer service platform. How may I assist you?"
     },
     {
       "tag": "greeting",
@@ -37,17 +37,17 @@
     {
       "tag": "greeting",
       "pattern": "How are you?",
-      "response": "Maswera sei! How can we help you with your banking today?"
+      "response": "Maswera sei! How can we help you with your banking needs today?"
     },
     {
       "tag": "greeting",
       "pattern": "Nice to meet you",
-      "response": "Welcome! What would you like to know about our banking services?"
+      "response": "Welcome! What would you like me to assist you with today?"
     },
     {
       "tag": "greeting",
       "pattern": "Pleasure to meet you",
-      "response": "Mhoroi! How can I assist you with your account or other banking matters?"
+      "response": "Pleasure to meet you too! How can I assist you with your account or other banking matters?"
     },
     {
       "tag": "greeting",
@@ -81,7 +81,7 @@
     },
     {
       "tag": "greeting",
-      "pattern": "Makadii",
+      "pattern": "Makadinii",
       "response": "Makadiiko! I'm here to help with any banking queries you might have."
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "tag": "greeting",
-      "pattern": "Mauya kuservice yedu",
+      "pattern": "Good Morning",
       "response": "Hello! How may I be of assistance with your financial needs?"
     },
     {

@@ -2,3 +2,6 @@ django
 twilio
 scikit-learn
 pandas
+
+# Will add every requirements we need 
+# Use pip install -r requirements

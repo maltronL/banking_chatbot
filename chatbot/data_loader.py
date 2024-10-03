@@ -6,3 +6,9 @@ def load_data(file_path):
 
 # Load the data
 data = load_data('data/greetings.json')
+
+###
+# Implement the data loading in here, after the greeting logic works as desired,will have loaders as 
+# gr_data -> for greeting, 
+# ln_data->for loan, 
+# acc_data-> for account data etc.
