@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-wdn+8mlpvvbesja#rmi^bqp3=j=0j_fe6@5r7b()!ps4@a%k(i
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    '3093-196-43-115-98.ngrok-free.app'
+]
 
 
 # Application definition
